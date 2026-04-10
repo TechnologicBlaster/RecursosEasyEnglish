@@ -1,2 +1,42 @@
+Aqui se encuentra toda la estructura completa del proyecto EasyEnglish / Se necesita descargar Visual Studio o algun programa que pueda abrir y modificar Flutter
+
 En la carpeta assets se encuentarn todos los recursos utilizados para la creacion de la aplicacion (no son muchos realmente)
-Em la carpeta lib se encuentra todas las pantallas y el codigo entero del proyecto
+En la carpeta lib se encuentra todas las pantallas y el codigo entero del proyecto
+  -Cada Archivo esta dividido por su categoria y funcion
+/lib
+│   main.dart
+│   home_screen.dart
+│   splash_screen.dart
+│
+├── pages
+│   ├── about_page.dart
+│   ├── games_page.dart
+│   ├── lessons_page.dart
+│   ├── materials_page.dart
+│   └── quiz_page.dart
+│
+├── providers
+│   └── theme_provider.dart
+│
+├── services
+│   └── pdf_service.dart
+│
+├── themes
+│   └── app_themes.dart
+│
+├── utils
+│   ├── english_data.dart
+│   ├── games_data.dart
+│   ├── platform_helper.dart
+│   ├── responsive_utils.dart
+│   ├── screen_protection_mixin.dart
+│   ├── size_config.dart
+│
+└── widgets
+    ├── pdf_viewer.dart
+    ├── responsive_widgets.dart
+Se tiene que mantener la estructura para que no se destruya o deje de funcionar la aplicacion
+
+El archivo "pubspec.yaml" sirve para incluir assets, dependencias o funcionalidades extras a la aplicacion
+
+El resto solo son archivos complementarios, los cuales no es recomendable moverlos mucho
